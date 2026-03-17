@@ -1,0 +1,5 @@
+[
+  {name: 'UN Global Plastics Treaty (INC)', score: 9, status: 'hot', desc: 'INC negotiations ongoing. Petrostate bloc blocking binding treaty at Busan.', ncrs: {tipping_threshold:8, conformity_trap_risk:6, benefit_visibility:9, penalty_reduction:7, broad_angle_potential:9, leader_persistence:8, overall_readiness:47}},
+  {name: 'US Break Free From Plastic Pollution Act', score: 8, status: 'hot', desc: 'Federal bill mandating EPR and phasing out single-use plastics.', ncrs: {tipping_threshold:7, conformity_trap_risk:6, benefit_visibility:8, penalty_reduction:6, broad_angle_potential:8, leader_persistence:7, overall_readiness:42}},
+  {name: 'EU Packaging & Packaging Waste Regulation (PPWR)', score: 8, status: 'warm', desc: 'EU mandate for reuse targets and recycled content across all packaging.', ncrs: {tipping_threshold:6, conformity_trap_risk:5, benefit_visibility:8, penalty_reduction:7, broad_angle_potential:8, leader_persistence:8, overall_readiness:42}}
+]

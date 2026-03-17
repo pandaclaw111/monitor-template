@@ -1,0 +1,1 @@
+@media (max-width: 600px) { .filters select, .filters input[type=search] { width: 100%; min-width: 0; flex: 1 1 calc(50% - 4px); font-size: 11px; } .filters { gap: 6px; } }

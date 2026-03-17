@@ -1,0 +1,22 @@
+[
+  { name: 'American Chemistry Council (ACC)', movements: ['Plastics Treaty Blocking', 'Preemption Laws', 'Chemical Recycling', 'EPR Opposition'],
+    harm: 'Lobbies against plastics treaty + funds state preemption laws + promotes false chemical recycling solutions + funds EPR legal challenges',
+    claim: '"Plastics make it possible" / "Advanced recycling"',
+    leverage: 'Brand audit exposure + state-level EPR momentum + chemical recycling failure data + treaty negotiation transparency' },
+  { name: 'Coca-Cola / PepsiCo / Nestlé', movements: ['Plastic Pollution', 'Corporate Accountability', 'BFFP Brand Audit', 'Packaging Reform'],
+    harm: '#1, #2, #3 global plastic polluters (BFFP brand audit 6 years running) + lobbying against deposit return schemes + greenwashing recycling pledges',
+    claim: '"World Without Waste" / "Every bottle back"',
+    leverage: 'Brand audit naming + consumer pressure + EU PPWR compliance requirements + shareholder advocacy' },
+  { name: 'ExxonMobil / Shell / SABIC (Petrochemical)', movements: ['Plastic Production Expansion', 'Plastics Treaty Blocking', 'Climate', 'Fossil Fuels'],
+    harm: 'Planning to double plastic production by 2040 + funding LMG bloc at treaty negotiations + petrochemical expansion in Global South',
+    claim: '"Meeting growing demand" / "Advanced recycling solutions"',
+    leverage: 'Plastics-climate nexus data (3.4% of emissions) + treaty production cap proposals + stranded asset risk + investor pressure' },
+  { name: 'Like-Minded Group (Saudi Arabia, Russia, Iran)', movements: ['Plastics Treaty Blocking', 'Petrochemical Expansion', 'Production Limits Opposition'],
+    harm: 'Blocked binding treaty at INC-5 and INC-5.2 + oppose production caps + oppose polymer-specific restrictions + demand consensus rule to veto',
+    claim: '"National sovereignty" / "Consensus-based process"',
+    leverage: 'Article 15 voting (2/3 majority) bypasses consensus + HAC coalition building + public exposure of blocking tactics' },
+  { name: 'Plastic Packaging Manufacturers (Hilex Poly, Novolex)', movements: ['Bag Ban Opposition', 'Preemption Laws', 'EPR Legal Challenges'],
+    harm: 'Funded $6M California bag ban referendum + lobby for preemption laws blocking local plastic bans + support NAW lawsuit against Oregon EPR',
+    claim: '"Consumer choice" / "Recyclable packaging"',
+    leverage: 'Failed referendum history (CA Prop 67 lost) + growing state EPR momentum + public opinion shift on plastics' }
+]

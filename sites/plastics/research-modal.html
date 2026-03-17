@@ -1,0 +1,34 @@
+<div class="research-modal-overlay" id="research-modal-overlay">
+  <div class="research-modal">
+    <button class="research-modal-close" id="research-modal-close">×</button>
+    <div class="research-modal-title" id="research-modal-title">📚 Request Additional Research</div>
+    <div class="research-modal-subtitle">Submit a request for deeper investigation on this case. Our research team will review and prioritize.</div>
+    
+    <div class="research-case-context">
+      📋 Case: <strong id="research-case-name"></strong>
+      <span style="color:var(--text-muted);font-size:10px;" id="research-case-id-display"></span>
+    </div>
+    
+    <div class="research-form-group">
+      <label class="research-form-label" for="research-type">Request Type</label>
+      <select class="research-form-select" id="research-type">
+        <option value="deep_research">Deep research</option>
+        <option value="source_verification">Source verification</option>
+        <option value="update_data">Update data</option>
+        <option value="add_missing_info">Add missing info</option>
+        <option value="bug_error_report">Bug/error report</option>
+      </select>
+    </div>
+    
+    <div class="research-form-group">
+      <label class="research-form-label" for="research-description">Description</label>
+      <textarea class="research-form-textarea" id="research-description" placeholder="What specifically would you like researched? Any particular questions, missing data, or errors you've noticed..."></textarea>
+    </div>
+    
+    <div class="research-form-group">
+      <label class="research-form-label">Priority</label>
+      <div class="research-priority-row">
+        <button class="research-priority-btn active" data-priority="normal" id="priority-normal">📋 Normal</button>
+        <button class="research-priority-btn urgent" data-priority="urgent" id="priority-urgent">🔥 Urgent</button>
+      </div>
+    </div>

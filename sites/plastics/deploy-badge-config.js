@@ -1,0 +1,21 @@
+{
+  'UN Global Plastics Treaty (INC)': 'act-now', 'UN Global Plastics Treaty — INC Process Overview': 'act-now',
+  'INC-5 Busan Failure & The Like-Minded Group': 'act-now',
+  'US Break Free From Plastic Pollution Act': 'act-now', 'Break Free From Plastic Pollution Act (Federal)': 'act-now',
+  'EU Packaging & Packaging Waste Regulation (PPWR)': 'act-now', 'EU Packaging and Packaging Waste Regulation (PPWR)': 'act-now',
+  'California SB 54': 'act-now', 'Oregon Plastic Pollution and Recycling Modernization Act (SB 582)': 'act-now',
+  'NAW v. Oregon DEQ — Constitutional Challenge to EPR Model': 'act-now',
+  'PFAS Forever Chemicals in Plastics — International Regulatory Push': 'act-now', 'PFAS Plastics Contamination — Regulatory Gaps in 2026': 'act-now',
+  'Microplastics — WHO Review and Emerging Regulation': 'act-now', 'Microplastics in Drinking Water — EPA Action Gap': 'act-now',
+  'Ocean Plastics Crisis and Global Ghost Gear Initiative': 'act-now',
+  'Break Free From Plastic — Brand Audit Movement': 'act-now',
+  'High Ambition Coalition (HAC) to End Plastic Pollution': 'act-now',
+  'Fossil Fuel Industry Blocking of Plastics Treaty': 'act-now',
+  'Colorado Producer Responsibility Program for Statewide Recycling (HB 22-1355)': 'act-now',
+  'Maryland Packaging EPR Law (SB 901)': 'act-now',
+  'Washington Recycling Reform Act (Packaging EPR)': 'act-now',
+  'Massachusetts Packaging EPR Bill — Potential 2026 Victory': 'prepare',
+  'Deposit Return Systems (DRS) for Plastic Bottles — Global Expansion': 'prepare',
+  'Plastic Production Boom — Petrochemical Expansion Plans': 'act-now',
+  'Extended Producer Responsibility (EPR) — Global Expansion': 'act-now'
+}
