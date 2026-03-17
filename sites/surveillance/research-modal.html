@@ -1,0 +1,35 @@
+<div class="research-modal-overlay" id="research-modal-overlay">
+  <div class="research-modal">
+    <button class="research-modal-close" onclick="closeResearchModal()">×</button>
+    <div class="research-modal-title" id="research-modal-title">📚 Request Additional Research</div>
+    <div class="research-modal-subtitle">Submit a request for deeper research, source verification, or report an issue with this case.</div>
+    
+    <div class="research-case-context">
+      <span>📋</span>
+      <span id="research-case-name"></span>
+      <span class="case-id" id="research-case-id"></span>
+    </div>
+    
+    <div class="research-form-group">
+      <label class="research-form-label" for="research-type">Request Type</label>
+      <select class="research-form-select" id="research-type">
+        <option value="Deep research">Deep research</option>
+        <option value="Source verification">Source verification</option>
+        <option value="Update data">Update data</option>
+        <option value="Add missing info">Add missing info</option>
+        <option value="Bug/error report">Bug/error report</option>
+      </select>
+    </div>
+    
+    <div class="research-form-group">
+      <label class="research-form-label" for="research-description">Description</label>
+      <textarea class="research-form-textarea" id="research-description" placeholder="What specifically needs research or fixing? Be as detailed as possible..."></textarea>
+    </div>
+    
+    <div class="research-form-group">
+      <label class="research-form-label">Priority</label>
+      <div class="research-priority-pills">
+        <button class="research-priority-pill active" data-priority="normal" onclick="setResearchPriority(this)">Normal</button>
+        <button class="research-priority-pill urgent" data-priority="urgent" onclick="setResearchPriority(this)">🔥 Urgent</button>
+      </div>
+    </div>
